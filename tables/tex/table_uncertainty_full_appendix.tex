@@ -1,0 +1,34 @@
+% Requires: \usepackage{booktabs,longtable,pdflscape,caption}
+\begin{landscape}
+\small
+\begin{longtable}{@{} p{3.0cm} p{2.4cm} p{4.6cm} p{4.6cm} p{3.6cm} @{}}
+\caption{Full uncertainty and data-quality summary.}\label{tab:uncertainty_full}\\
+\toprule
+Source & Affected quantity & Likely effect & Mitigation used & Remaining limitation \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\small\textit{Uncertainty summary (continued)}}\\
+\toprule
+Source & Affected quantity & Likely effect & Mitigation used & Remaining limitation \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\small\textit{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Peak/minimum position identification & $x_m$, $x_n$ & Shifts feature position; systematic bias in slope & Smoothing + symmetric averaging; visual inspection & $\sim$0.1--0.5 mm positional uncertainty depending on peak sharpness\\[2pt]
+Saturation at 100\% intensity & Central peak position; FWHM & Central max position may be smeared; FWHM underestimated & Used s0to100 where available; flagged saturated runs & Central max position robust if peak is symmetric; FWHM not quoted for saturated runs\\[2pt]
+Low signal in outer side fringes & High-order $x_m$, $x_n$ & Noisy outer features; may miss high-order minima/maxima & Used smoothing for detection; excluded ambiguous features & High-order features (m,n > 3) treated cautiously\\[2pt]
+Slit width a tolerance ($\pm$10\% typical) & $a_{\mathrm{fit}}$ vs $a_{\mathrm{nom}}$ comparison & Nominal a may differ from actual a by up to $\pm$10\% & Used fitted $a_{\mathrm{fit}}$ as experimental result; quoted percent difference & Limits interpretation of percent difference as experimental error\\[2pt]
+Slit separation d tolerance ($\pm$5--10\%) & $\lambda_{\mathrm{fit}}$ & Systematic shift in $\lambda_{\mathrm{fit}}$ of order $\pm$5--10\% & Quoted percent difference relative to 650 nm & Contributes $\sim$5--10\% to lambda uncertainty\\[2pt]
+Slit-to-sensor distance L ($\pm$5 mm estimated) & $a_{\mathrm{fit}}$, $\lambda_{\mathrm{fit}}$ & Proportional error: $\Delta L$/L $\sim$ $\pm$0.6\% & Used L=0.87 m as stated; noted as fixed constant & $\sim$0.6\% contribution to final results\\[2pt]
+Laser alignment and drift & Central max position; intensity symmetry & Asymmetric patterns; shifted central max & Recentered each run on global maximum & Residual asymmetry possible; checked left-right consistency\\[2pt]
+Sensor aperture width (ap=1.5 or 0.2 mm) & Measured fringe positions & Finite aperture smooths fine structure; shifts apparent minima & Noted aperture in metadata; used ap=0.2mm for multi-slit runs & Small aperture (0.2mm) preferred; 1.5mm may broaden minima\\[2pt]
+Nonuniform scan speed / sensor wobble & All positions & Non-uniform point spacing; position noise & Checked monotonicity; position axis treated as reliable & Non-monotonic runs flagged; none found in this dataset\\[2pt]
+Arbitrary PASCO position zero & All raw positions & Cannot use raw positions directly & Recentered all runs to central maximum & Centered position is physically meaningful\\[2pt]
+Small-angle approximation (x/L $\ll$ 1) & $a_{\mathrm{fit}}$, $\lambda_{\mathrm{fit}}$ & Error of order (x/L)2/2; < 1\% for x < 30 mm, L=0.87 m & Noted; values are within small-angle regime & Negligible for this dataset\\[2pt]
+Intensity as \% of scale max & Absolute intensity comparisons & Cannot directly compare intensities across sensitivity settings & Only compared feature positions; avoided cross-sensitivity intensity comparison & Main results (positions) unaffected\\[2pt]
+Sensitivity stitching reliability & Stitched intensity profiles & If 100x scaling is inaccurate, stitched profile is wrong & Tested scaling factor; rejected stitching when rel\_std > 0.5 & Stitching used only where scaling was confirmed\\[2pt]
+\end{longtable}
+\end{landscape}

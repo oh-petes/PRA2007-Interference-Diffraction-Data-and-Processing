@@ -1,0 +1,14 @@
+source_of_uncertainty,affected_quantity,likely_effect,mitigation_used,remaining_limitation
+Peak/minimum position identification,"x_m, x_n",Shifts feature position; systematic bias in slope,Smoothing + symmetric averaging; visual inspection,~0.1--0.5 mm positional uncertainty depending on peak sharpness
+Saturation at 100% intensity,Central peak position; FWHM,Central max position may be smeared; FWHM underestimated,Used s0to100 where available; flagged saturated runs,Central max position robust if peak is symmetric; FWHM not quoted for saturated runs
+Low signal in outer side fringes,"High-order x_m, x_n",Noisy outer features; may miss high-order minima/maxima,Used smoothing for detection; excluded ambiguous features,"High-order features (m,n > 3) treated cautiously"
+Slit width a tolerance (+/-10% typical),a_exp vs a_nom comparison,Nominal a may differ from actual a by up to +/-10%,Used fitted a_exp as experimental result; quoted percent difference,Limits interpretation of percent difference as experimental error
+Slit separation d tolerance (+/-5--10%),lambda_exp,Systematic shift in lambda_exp of order +/-5--10%,Quoted percent difference relative to 650 nm,Contributes ~5--10% to lambda uncertainty
+Slit-to-sensor distance L (+/-5 mm estimated),"a_exp, lambda_exp",Proportional error: DeltaL/L ~ +/-0.6%,Used L=0.87 m as stated; noted as fixed constant,~0.6% contribution to final results
+Laser alignment and drift,Central max position; intensity symmetry,Asymmetric patterns; shifted central max,Recentered each run on global maximum,Residual asymmetry possible; checked left-right consistency
+Sensor aperture width (ap=1.5 or 0.2 mm),Measured fringe positions,Finite aperture smooths fine structure; shifts apparent minima,Noted aperture in metadata; used ap=0.2mm for multi-slit runs,Small aperture (0.2mm) preferred; 1.5mm may broaden minima
+Nonuniform scan speed / sensor wobble,All positions,Non-uniform point spacing; position noise,Checked monotonicity; position axis treated as reliable,Non-monotonic runs flagged; none found in this dataset
+Arbitrary PASCO position zero,All raw positions,Cannot use raw positions directly,Recentered all runs to central maximum,Centered position is physically meaningful
+Small-angle approximation (x/L << 1),"a_exp, lambda_exp","Error of order (x/L)2/2; < 1% for x < 30 mm, L=0.87 m",Noted; values are within small-angle regime,Negligible for this dataset
+Intensity as % of scale max,Absolute intensity comparisons,Cannot directly compare intensities across sensitivity settings,Only compared feature positions; avoided cross-sensitivity intensity comparison,Main results (positions) unaffected
+Sensitivity stitching reliability,Stitched intensity profiles,"If 100x scaling is inaccurate, stitched profile is wrong",Tested scaling factor; rejected stitching when rel_std > 0.5,Stitching used only where scaling was confirmed

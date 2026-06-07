@@ -1,0 +1,25 @@
+% Requires: \usepackage{booktabs,longtable,caption}
+\begin{longtable}{@{} l r r r r r @{}}
+\caption{Single-slit symmetric $\Delta x$ check. $a_{\Delta x} = 2m\lambda L/\Delta x_m$ is quoted separately from the linear-fit result $a_{\mathrm{fit}}$.}\label{tab:ss_deltax}\\
+\toprule
+Run & $a_{\mathrm{nom}}$ (mm) & Order $m$ & $\Delta x_m$ (mm) & $a_{\Delta x}$ (mm) & Difference (\%) \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\small\textit{Single-slit $\Delta x$ (continued)}}\\
+\toprule
+Run & $a_{\mathrm{nom}}$ (mm) & Order $m$ & $\Delta x_m$ (mm) & $a_{\Delta x}$ (mm) & Difference (\%) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\small\textit{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+run1 & 0.04 & 2 & 59.1 & 0.0383 & -4.3\\
+run3 & 0.08 & 3 & 42.9 & 0.0791 & -1.1\\
+run3 & 0.08 & 5 & 70.8 & 0.0799 & -0.2\\
+run3 & 0.08 & 7 & 98.9 & 0.0801 & +0.1\\
+run4 & 0.08 & 2 & 27.5 & 0.0823 & +2.8\\
+run9 & 0.04 & 4 & 111.7 & 0.0405 & +1.3\\
+run9 & 0.04 & 5 & 137.8 & 0.0410 & +2.6\\
+\end{longtable}

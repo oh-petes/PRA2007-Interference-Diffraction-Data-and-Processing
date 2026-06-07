@@ -1,0 +1,22 @@
+% Requires: \usepackage{booktabs,tabularx,threeparttable,caption}
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Main sources of uncertainty in the diffraction and interference analysis.}
+\label{tab:uncertainty}
+\small
+\begin{tabularx}{\linewidth}{@{} p{3.0cm} X X @{}}
+\toprule
+Source & Main effect & Mitigation / remaining limitation \\
+\midrule
+Feature identification & Position uncertainty $\pm$0.1--0.5\,mm in $x_m$, $x_n$ & Symmetric averaging where both sides detected; non-overlapping search windows\\[3pt]
+Saturation (s0to1) & Inner fringes clipped at 100\,\%; inner orders unreliable & Saturation edge identified; affected orders excluded; s0to100 used for comparison\\[3pt]
+Low side-fringe signal (s0to100) & s0to100 side features near noise floor after $\times$100 scaling & s0to1 used for feature positions; s0to100 for central-peak comparison only\\[3pt]
+Slit and disk tolerances & Nominal $a$ and $d$ uncertain by $\sim\!\pm$5--10\,\% & Percentage difference quoted; $a_{\mathrm{fit}}$ treated as consistency check\\[3pt]
+Distance $L$ & $L=0.87$\,m; estimated uncertainty $\pm$5\,mm ($\pm$0.6\,\%) & Treated as fixed; $<1$\,\% contribution to slope\\[3pt]
+Sensor aperture & 1.5\,mm (SS) or 0.2\,mm (DS) averages over $\sim$fringe width & 0.2\,mm aperture preferred for DS; 1.5\,mm may shift apparent SS minima\\[3pt]
+Sensitivity scaling & Measured s0to1/s0to100 ratio $\approx$38, not the expected $\times$100 & Each sensitivity run analysed independently; scaling for comparison overlays only\\[3pt]
+\bottomrule
+\end{tabularx}
+\end{threeparttable}
+\end{table}

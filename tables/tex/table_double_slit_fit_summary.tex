@@ -1,0 +1,29 @@
+% Requires: \usepackage{booktabs,tabularx,threeparttable,caption}
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Double-slit linear-fit wavelength estimates.}
+\label{tab:ds_fit}
+\small
+\begin{tabularx}{\linewidth}{@{} l r r l r r r X @{}}
+\toprule
+Run & $a$ & $d$ & Sensor & Orders & $\lambda_{\mathrm{fit}}$ & Difference & Note \\
+    & (mm) & (mm) & setting & used & (nm) & from 650\,nm (\%) & \\
+\midrule
+run10 & 0.04 & 0.250 & s0to1 & 7 & 675.6 & +3.9 & sat.\ skipped\\
+run11 & 0.04 & 0.250 & s0to100 & 10 & 648.0 & -0.3 & low-res\\
+run12 & 0.04 & 0.500 & s0to1 & 6 & 619.5 & -4.7 & LR; sat.\ skipped\\
+run13 & 0.04 & 0.500 & s0to100 & 9 & 666.3 & +2.5 & low-res\\
+run14 & 0.08 & 0.250 & s0to1 & 13 & 658.0 & +1.2 & sat.\ skipped\\
+run16 & 0.08 & 0.500 & s0to1 & 3 & 646.6 & -0.5 & LR; sat.\ skipped\\
+run17 & 0.08 & 0.500 & s0to100 & 6 & 652.1 & +0.3 & low-res\\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}
+\small
+\item $\lambda_{\mathrm{fit}}$ is calculated from the fitted slope $S$ of $|x_n|$ against interference order~$n$, using $\lambda_{\mathrm{fit}} = S_{\mathrm{double}}\,d/L$.
+\item \emph{LR} (low-res)\,= fewer than 3 data points per fringe; feature assignment should be treated cautiously. \emph{sat.\ skipped}\,= inner orders within the saturated central region were excluded from the fit.
+\item Run with no valid fit: run15.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

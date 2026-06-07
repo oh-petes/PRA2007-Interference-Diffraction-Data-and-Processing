@@ -1,0 +1,10 @@
+run_id,nominal_a_mm,wavelength_nm,L_m,selected_orders_m,fitted_slope_m_per_order,a_exp_mm,percent_difference,R_squared,feature_selection_notes
+run1_N1_red650_a0.04mm_dNA_ap1.5mm_L0.87m_s0to1,0.04,650.0,0.87,[2],,,,,sym avg m=[2]; insufficient features for fit
+run2_N1_red650_a0.04mm_dNA_ap1.5mm_L0.87m_s0to1,0.04,650.0,0.87,"[2, 3]",0.013200000000000017,0.042840909090909034,7.102272727272582,1.0,"m=1: skipped (expected 14.1 mm <= sat zone +/-23.0 mm); one-sided m=[2, 3]"
+run3_N1_red650_a0.08mm_dNA_ap1.5mm_L0.87m_s0to1,0.08,650.0,0.87,"[3, 5, 7, 9]",0.006755,0.0837157660991858,4.644707623982242,0.9991219643037978,"m=1: skipped (expected 7.1 mm <= sat zone +/-16.2 mm); m=2: skipped (expected 14.1 mm <= sat zone +/-16.2 mm); sym avg m=[3, 5, 7]; one-sided m=[9]"
+run4_N1_red650_a0.08mm_dNA_ap1.5mm_L0.87m_s0to100,0.08,650.0,0.87,[2],,,,,sym avg m=[2]; insufficient features for fit
+run5_N1_red650_a0.02mm_dNA_ap1.5mm_L0.87m_s0to1,0.02,650.0,0.87,[],,,,,insufficient features for fit
+run6_N1_red650_a0.02mm_dNA_ap1.5mm_L0.87m_s0to100,0.02,650.0,0.87,[1],,,,,one-sided m=[1]; insufficient features for fit
+run7_N1_red650_a0.16mm_dNA_ap1.5mm_L0.87m_s0to1,0.16,650.0,0.87,"[7, 8, 9, 10, 11]",0.0033199999999999953,0.17033132530120507,6.457078313253164,0.9839671487234419,"m=1: skipped (expected 3.5 mm <= sat zone +/-21.5 mm); m=2: skipped (expected 7.1 mm <= sat zone +/-21.5 mm); m=3: skipped (expected 10.6 mm <= sat zone +/-21.5 mm); m=4: skipped (expected 14.1 mm <= sat zone +/-21.5 mm); m=5: skipped (expected 17.7 mm <= sat zone +/-21.5 mm); m=6: skipped (expected 21.2 mm <= sat zone +/-21.5 mm); one-sided m=[7, 8, 9, 10, 11]"
+run8_N1_red650_a0.16mm_dNA_ap1.5mm_L0.87m_s0to100,0.16,650.0,0.87,[],,,,,insufficient features for fit
+run9_N1_red650_a0.04mm_dNA_ap1.5mm_L0.87m_s0to100,0.04,650.0,0.87,"[4, 5]",0.013049999999999999,0.04333333333333334,8.333333333333352,1.0,"sym avg m=[4, 5]"

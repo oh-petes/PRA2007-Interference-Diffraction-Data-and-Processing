@@ -1,0 +1,22 @@
+run_id,N,wavelength_nm,a_mm,d_mm,aperture_mm,L_m,sensitivity,number_of_points,saturation_detected,recommended_use,notes
+run1_N1_red650_a0.04mm_dNA_ap1.5mm_L0.87m_s0to1,1,650.0,0.04,,1.5,0.87,s0to1,577,False,primary quantitative analysis,Low saturation; good for single-slit linear fit
+run2_N1_red650_a0.04mm_dNA_ap1.5mm_L0.87m_s0to1,1,650.0,0.04,,1.5,0.87,s0to1,403,True,primary quantitative analysis,Moderate saturation (11%); side minima usable
+run3_N1_red650_a0.08mm_dNA_ap1.5mm_L0.87m_s0to1,1,650.0,0.08,,1.5,0.87,s0to1,437,True,primary quantitative analysis,Moderate saturation (10%); side minima usable
+run4_N1_red650_a0.08mm_dNA_ap1.5mm_L0.87m_s0to100,1,650.0,0.08,,1.5,0.87,s0to100,409,False,supporting saturation check,s0to100; use for central peak shape if s0to1 saturated
+run5_N1_red650_a0.02mm_dNA_ap1.5mm_L0.87m_s0to1,1,650.0,0.02,,1.5,0.87,s0to1,363,False,primary quantitative analysis,Low saturation; good for single-slit linear fit
+run6_N1_red650_a0.02mm_dNA_ap1.5mm_L0.87m_s0to100,1,650.0,0.02,,1.5,0.87,s0to100,343,False,supporting saturation check,s0to100; use for central peak shape if s0to1 saturated
+run7_N1_red650_a0.16mm_dNA_ap1.5mm_L0.87m_s0to1,1,650.0,0.16,,1.5,0.87,s0to1,670,True,primary quantitative analysis,Moderate saturation (14%); side minima usable
+run8_N1_red650_a0.16mm_dNA_ap1.5mm_L0.87m_s0to100,1,650.0,0.16,,1.5,0.87,s0to100,420,False,supporting saturation check,s0to100; use for central peak shape if s0to1 saturated
+run9_N1_red650_a0.04mm_dNA_ap1.5mm_L0.87m_s0to100,1,650.0,0.04,,1.5,0.87,s0to100,317,False,supporting saturation check,s0to100; use for central peak shape if s0to1 saturated
+run10_N2_red650_a0.04mm_d0.25mm_ap0.2mm_L0.87m_s0to1,2,650.0,0.04,0.25,0.2,0.87,s0to1,946,True,primary quantitative analysis,Low saturation; good for double-slit fringe fitting
+run11_N2_red650_a0.04mm_d0.25mm_ap0.2mm_L0.87m_s0to100,2,650.0,0.04,0.25,0.2,0.87,s0to100,337,False,supporting saturation check,s0to100; captures central fringes when s0to1 saturates
+run12_N2_red650_a0.04mm_d0.5mm_ap0.2mm_L0.87m_s0to1,2,650.0,0.04,0.5,0.2,0.87,s0to1,562,True,primary quantitative analysis,Low saturation; good for double-slit fringe fitting
+run13_N2_red650_a0.04mm_d0.5mm_ap0.2mm_L0.87m_s0to100,2,650.0,0.04,0.5,0.2,0.87,s0to100,424,False,supporting saturation check,s0to100; captures central fringes when s0to1 saturates
+run14_N2_red650_a0.08mm_d0.25mm_ap0.2mm_L0.87m_s0to1,2,650.0,0.08,0.25,0.2,0.87,s0to1,933,True,primary quantitative analysis,Low saturation; good for double-slit fringe fitting
+run15_N2_red650_a0.08mm_d0.25mm_ap0.2mm_L0.87m_s0to100,2,650.0,0.08,0.25,0.2,0.87,s0to100,238,False,supporting saturation check,s0to100; captures central fringes when s0to1 saturates
+run16_N2_red650_a0.08mm_d0.5mm_ap0.2mm_L0.87m_s0to1,2,650.0,0.08,0.5,0.2,0.87,s0to1,494,True,primary quantitative analysis,Low saturation; good for double-slit fringe fitting
+run17_N2_red650_a0.08mm_d0.5mm_ap0.2mm_L0.87m_s0to100,2,650.0,0.08,0.5,0.2,0.87,s0to100,353,False,supporting saturation check,s0to100; captures central fringes when s0to1 saturates
+run18_N3_red650_a0.04mm_d0.125mm_ap0.2mm_L0.87m_s0to1,3,650.0,0.04,0.125,0.2,0.87,s0to1,485,True,qualitative comparison only,N=3: used for multi-slit extension comparison
+run19_N3_red650_a0.04mm_d0.125mm_ap0.2mm_L0.87m_s0to100,3,650.0,0.04,0.125,0.2,0.87,s0to100,398,False,qualitative comparison only,N=3 s0to100: secondary multi-slit reference
+run20_N4_red650_a0.04mm_d0.125mm_ap0.2mm_L0.87m_s0to1,4,650.0,0.04,0.125,0.2,0.87,s0to1,557,True,qualitative comparison only,N=4: used for multi-slit extension comparison
+run21_N4_red650_a0.04mm_d0.125mm_ap0.2mm_L0.87m_s0to100,4,650.0,0.04,0.125,0.2,0.87,s0to100,441,False,qualitative comparison only,N=4 s0to100: secondary multi-slit reference

@@ -1,0 +1,25 @@
+% Requires: \usepackage{booktabs,tabularx,threeparttable,caption}
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Single-slit linear-fit results for runs with sufficient detected minima.}
+\label{tab:ss_fit}
+\small
+\begin{tabularx}{\linewidth}{@{} l r l l r r r @{}}
+\toprule
+Run & $a_{\mathrm{nom}}$ & Sensor & Minima orders & $a_{\mathrm{fit}}$ & Difference & $R^{2}$ \\
+    & (mm) & setting & used & (mm) & from nom.\ (\%) & \\
+\midrule
+run2 & 0.04 & s0to1 & 2, 3 & 0.0428 & +7.1 & 1.0000\\
+run3 & 0.08 & s0to1 & 3, 5, 7, 9 & 0.0837 & +4.6 & 0.9991\\
+run7 & 0.16 & s0to1 & 7, 8, 9, 10, 11 & 0.1703 & +6.5 & 0.9840\\
+run9 & 0.04 & s0to100 & 4, 5 & 0.0433 & +8.3 & 1.0000\\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}
+\small
+\item $a_{\mathrm{fit}}$ is calculated from the fitted slope $S$ of $|x_m|$ against diffraction order~$m$, using $a_{\mathrm{fit}} = \lambda L / S_{\mathrm{single}}$. This is treated as a consistency check of the single-slit diffraction model, not as the main unknown.
+\item Runs with fewer than two reliable minima (run1, run4, run5, run6, run8) are excluded from this table and discussed in the appendix.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
